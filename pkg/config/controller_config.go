@@ -14,7 +14,7 @@ const (
 	flagEnableGoProfiling            = "enable-goprofiling"
 	defaultLogLevel                  = "info"
 	defaultMaxConcurrentReconciles   = 3
-	defaultEndpointsChunkSize        = 200
+	defaultEndpointsChunkSize        = 3
 	defaultEnableConfigMapCheck      = true
 	flagPodUpdateBatchPeriodDuration = "pod-update-batch-period-duration"
 	defaultBatchPeriodDuration       = 1 * time.Second
